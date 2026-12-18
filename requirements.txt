@@ -1,0 +1,6 @@
+PySide6-Essentials>=6.7
+rapidocr>=3.4
+onnxruntime>=1.20
+numpy
+openpyxl
+comtypes

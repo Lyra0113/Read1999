@@ -1,0 +1,2 @@
+Noto Serif 是 Google 的免费开源字体，用 SIL Open Font License 1.1 授权（全文见同文件夹的 OFL.txt）。
+Read 1999 用它显示英文原文，因为它和《重返未来：1999》国际服的正文字体很像。
